@@ -1,0 +1,70 @@
+/* App.css */
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  color: #F5F1E7; /* parchment color */
+  background-color: #4B000F; /* fallback deep maroon */
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Navbar stays on top */
+nav, header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 50;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Make all images responsive */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Heritage Background Pattern */
+.bg-heritage-pattern {
+  background-image: url("./assets/pattern.png"); /* add your pattern image */
+  background-repeat: repeat;
+  background-attachment: fixed;
+  background-size: 150px 150px;
+}
+
+/* Fullscreen Heritage Map */
+.heritage-map {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* Full screen height */
+  z-index: 10;
+}
+
+.heritage-map .leaflet-container {
+  width: 100%;
+  height: 100%;
+}
+
+
+/* Dome gallery grid */
+.dome-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.dome-gallery img {
+  border-radius: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.dome-gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
+}
