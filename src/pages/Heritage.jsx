@@ -177,7 +177,8 @@ const heritageData = [
 
 export default function Heritage() {
   return (
-    <section className="bg-black/10">
+    <section className="bg-black/10 min-h-screen flex flex-col">
+
       {/* Top Image */}
       <div className="w-full h-96 md:h-[500px] overflow-hidden mb-12">
         <img
@@ -192,7 +193,7 @@ export default function Heritage() {
       </h1>
 
       {/* Gallery Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 max-w-6xl mx-auto px-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 max-w-6xl mx-auto px-6 flex-1">
         {heritageData.map((item, i) => (
           <div
             key={i}
@@ -231,36 +232,46 @@ export default function Heritage() {
       </div>
 
       {/* Footer */}
-      <footer className="py-10 mt-12 text-center bg-black/40 backdrop-blur-md">
-        <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-6 text-parchment">
+      <footer className="mt-auto py-10 bg-black/30 backdrop-blur-md text-parchment">
+        <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          {/* About */}
           <div>
-            <h3 className="font-bold text-2xl mb-4 text-heritageGold">Neural Nexus</h3>
-            <p className="text-base leading-relaxed">
+            <h3 className="font-bold text-lg mb-2 text-yellow-400">Neural Nexus</h3>
+            <p className="text-sm leading-relaxed mb-2">
               Preserving heritage manuscripts through AI-powered storytelling
-              and immersive culture exploration.
+              and immersive cultural exploration.
             </p>
+            <p className="text-xs text-gray-300">✨ Bridging the past with the future ✨</p>
           </div>
+
+          {/* Quick Links */}
           <div>
-            <h3 className="font-bold text-2xl mb-4 text-heritageGold">Quick Links</h3>
-            <ul className="text-base space-y-2">
-              <li><a href="/" className="hover:text-heritageGold">Home</a></li>
-              <li><a href="/about" className="hover:text-heritageGold">About</a></li>
-              <li><a href="/upload" className="hover:text-heritageGold">Upload</a></li>
-              <li><a href="/contact" className="hover:text-heritageGold">Contact</a></li>
+            <h3 className="font-bold text-lg mb-2 text-yellow-400">Quick Links</h3>
+            <ul className="text-sm space-y-1">
+              <li><a href="/" className="hover:text-yellow-400">Home</a></li>
+              <li><a href="/about" className="hover:text-yellow-400">About</a></li>
+              <li><a href="/upload" className="hover:text-yellow-400">Upload</a></li>
+              <li><a href="/contact" className="hover:text-yellow-400">Contact</a></li>
             </ul>
           </div>
+
+          {/* Follow Us */}
           <div>
-            <h3 className="font-bold text-2xl mb-4 text-heritageGold">Follow Us</h3>
-            <div className="flex justify-center space-x-6 text-lg">
-              <a href="#" className="hover:text-heritageGold">Facebook</a>
-              <a href="#" className="hover:text-heritageGold">Twitter</a>
-              <a href="#" className="hover:text-heritageGold">Instagram</a>
-            </div>
+            <h3 className="font-bold text-lg mb-2 text-yellow-400">Follow Us</h3>
+            <ul className="text-sm space-y-1">
+              <li><a href="#" className="hover:text-yellow-400">Facebook</a></li>
+              <li><a href="#" className="hover:text-yellow-400">Twitter</a></li>
+              <li><a href="#" className="hover:text-yellow-400">Instagram</a></li>
+              <li><a href="#" className="hover:text-yellow-400">LinkedIn</a></li>
+              <li><a href="#" className="hover:text-yellow-400">YouTube</a></li>
+            </ul>
           </div>
+
         </div>
-        <p className="text-center text-base mt-8 text-gray-200">
+        <div className="mt-4 border-t border-gray-600 pt-2 text-center text-sm text-gray-200">
           &copy; 2025 Neural Nexus. All Rights Reserved.
-        </p>
+        </div>
       </footer>
     </section>
   );

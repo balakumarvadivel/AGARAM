@@ -36,11 +36,11 @@ export default function Feedback() {
   };
 
   return (
-    <div className="bg-heritage-pattern bg-fixed bg-repeat min-h-screen flex flex-col">
+    <div className="font-serif text-parchment min-h-screen relative overflow-x-hidden bg-heritagePattern bg-cover bg-fixed flex flex-col">
+
       {/* Feedback Section */}
       <div className="flex-1 flex justify-center items-center px-6 py-16">
         <div className="bg-black/70 backdrop-blur-md text-parchment shadow-2xl rounded-2xl max-w-2xl w-full p-8 md:p-10">
-          {/* Heading */}
           <h2 className="text-3xl font-bold text-center text-[#FFD700] mb-2">
             Share Your Feedback
           </h2>
@@ -50,7 +50,6 @@ export default function Feedback() {
             will respond within 24 hours.
           </p>
 
-          {/* Form */}
           <form onSubmit={handleSubmit} className="space-y-5">
             {/* Row 1 - Name & Email */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -128,28 +127,16 @@ export default function Feedback() {
                 <option value="" hidden>
                   Select a category
                 </option>
-                <option
-                  value="bug"
-                  className="bg-[#FFD700] text-deepMaroon font-semibold"
-                >
+                <option value="bug" className="bg-[#FFD700] text-deepMaroon font-semibold">
                   Bug Report
                 </option>
-                <option
-                  value="feature"
-                  className="bg-[#FFD700] text-deepMaroon font-semibold"
-                >
+                <option value="feature" className="bg-[#FFD700] text-deepMaroon font-semibold">
                   Feature Request
                 </option>
-                <option
-                  value="uiux"
-                  className="bg-[#FFD700] text-deepMaroon font-semibold"
-                >
+                <option value="uiux" className="bg-[#FFD700] text-deepMaroon font-semibold">
                   UI/UX
                 </option>
-                <option
-                  value="general"
-                  className="bg-[#FFD700] text-deepMaroon font-semibold"
-                >
+                <option value="general" className="bg-[#FFD700] text-deepMaroon font-semibold">
                   General Feedback
                 </option>
               </select>
@@ -190,7 +177,6 @@ export default function Feedback() {
               </div>
             </div>
 
-            {/* Submit */}
             <button
               type="submit"
               disabled={!formData.message.trim()}
@@ -206,64 +192,46 @@ export default function Feedback() {
       </div>
 
       {/* Footer Section */}
-      <footer className="py-10 mt-12 text-center bg-black/40 backdrop-blur-md">
-        <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-6 text-parchment">
+      <footer className="py-8 mt-12 bg-black/30 text-parchment">
+        <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          {/* About */}
           <div>
-            <h3 className="font-bold text-2xl mb-4 text-heritageGold">
-              Neural Nexus
-            </h3>
-            <p className="text-base leading-relaxed">
+            <h3 className="font-bold text-lg mb-2 text-yellow-400">Neural Nexus</h3>
+            <p className="text-sm leading-relaxed mb-2">
               Preserving heritage manuscripts through AI-powered storytelling
-              and immersive culture exploration.
+              and immersive cultural exploration.
             </p>
+            <p className="text-xs text-gray-300">✨ Bridging the past with the future ✨</p>
           </div>
+
+          {/* Quick Links */}
           <div>
-            <h3 className="font-bold text-2xl mb-4 text-heritageGold">
-              Quick Links
-            </h3>
-            <ul className="text-base space-y-2">
-              <li>
-                <a href="/" className="hover:text-heritageGold">
-                  Home
-                </a>
-              </li>
-              <li>
-                <a href="/about" className="hover:text-heritageGold">
-                  About
-                </a>
-              </li>
-              <li>
-                <a href="/upload" className="hover:text-heritageGold">
-                  Upload
-                </a>
-              </li>
-              <li>
-                <a href="/contact" className="hover:text-heritageGold">
-                  Contact
-                </a>
-              </li>
+            <h3 className="font-bold text-lg mb-2 text-yellow-400">Quick Links</h3>
+            <ul className="text-sm space-y-1">
+              <li><a href="/" className="hover:text-yellow-400">Home</a></li>
+              <li><a href="/about" className="hover:text-yellow-400">About</a></li>
+              <li><a href="/upload" className="hover:text-yellow-400">Upload</a></li>
+              <li><a href="/contact" className="hover:text-yellow-400">Contact</a></li>
             </ul>
           </div>
+
+          {/* Follow Us */}
           <div>
-            <h3 className="font-bold text-2xl mb-4 text-heritageGold">
-              Follow Us
-            </h3>
-            <div className="flex justify-center space-x-6 text-lg">
-              <a href="#" className="hover:text-heritageGold">
-                Facebook
-              </a>
-              <a href="#" className="hover:text-heritageGold">
-                Twitter
-              </a>
-              <a href="#" className="hover:text-heritageGold">
-                Instagram
-              </a>
-            </div>
+            <h3 className="font-bold text-lg mb-2 text-yellow-400">Follow Us</h3>
+            <ul className="text-sm space-y-1">
+              <li><a href="#" className="hover:text-yellow-400">Facebook</a></li>
+              <li><a href="#" className="hover:text-yellow-400">Twitter</a></li>
+              <li><a href="#" className="hover:text-yellow-400">Instagram</a></li>
+              <li><a href="#" className="hover:text-yellow-400">LinkedIn</a></li>
+              <li><a href="#" className="hover:text-yellow-400">YouTube</a></li>
+            </ul>
           </div>
+
         </div>
-        <p className="text-center text-base mt-8 text-gray-200">
+        <div className="mt-4 border-t border-gray-600 pt-2 text-center text-sm text-gray-200">
           &copy; 2025 Neural Nexus. All Rights Reserved.
-        </p>
+        </div>
       </footer>
     </div>
   );

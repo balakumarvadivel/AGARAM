@@ -189,36 +189,59 @@ export default function Home() {
       </section>
 
       {/* Footer */}
-      <footer className="py-6 mt-8 relative text-parchment backdrop-blur-sm bg-black/30">
-        <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-4">
-          <div>
-            <h3 className="font-bold text-lg mb-2 text-yellow-400">Neural Nexus</h3>
-            <p className="text-sm leading-relaxed text-gray-100">
-              Preserving heritage manuscripts through AI-powered storytelling.
-            </p>
-          </div>
-          <div>
-            <h3 className="font-bold text-lg mb-2 text-yellow-400">Quick Links</h3>
-            <ul className="text-sm space-y-1 text-gray-100">
-              <li><Link to="/" className="hover:text-yellow-500">Home</Link></li>
-              <li><Link to="/upload" className="hover:text-yellow-500">Showcase</Link></li>
-              <li><Link to="/about" className="hover:text-yellow-500">About</Link></li>
-              <li><Link to="/contact" className="hover:text-yellow-500">Contact</Link></li>
-            </ul>
-          </div>
-          <div>
-            <h3 className="font-bold text-lg mb-2 text-yellow-400">Follow Us</h3>
-            <div className="flex space-x-4 text-sm text-gray-100">
-              <a href="#" className="hover:text-yellow-500">Facebook</a>
-              <a href="#" className="hover:text-yellow-500">Twitter</a>
-              <a href="#" className="hover:text-yellow-500">Instagram</a>
-            </div>
-          </div>
-        </div>
-        <p className="text-center text-sm mt-4 text-gray-100">
-          &copy; 2025 Neural Nexus. All Rights Reserved.
-        </p>
-      </footer>
+     <footer className="py-6 mt-8 bg-black/40 text-white">
+  <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-6">
+    
+    {/* About Section */}
+    <div>
+      <h3 className="font-bold text-lg mb-2 text-yellow-400">Neural Nexus</h3>
+      <p className="text-sm leading-relaxed mb-2">
+        Preserving heritage manuscripts through AI-powered storytelling and 
+        making cultural knowledge accessible to the world.
+      </p>
+      <p className="text-xs text-gray-300">✨ Bridging the past with the future ✨</p>
+    </div>
+
+    {/* Quick Links */}
+    <div>
+      <h3 className="font-bold text-lg mb-2 text-yellow-400">Quick Links</h3>
+      <ul className="text-sm space-y-1">
+        <li><Link to="/" className="hover:text-yellow-400">Home</Link></li>
+        <li><Link to="/upload" className="hover:text-yellow-400">Showcase</Link></li>
+        <li><Link to="/about" className="hover:text-yellow-400">About</Link></li>
+        <li><Link to="/contact" className="hover:text-yellow-400">Contact</Link></li>
+      </ul>
+    </div>
+
+    {/* Resources Section */}
+    <div>
+      <h3 className="font-bold text-lg mb-2 text-yellow-400">Resources</h3>
+      <ul className="text-sm space-y-1">
+        <li><a href="#" className="hover:text-yellow-400">Blog</a></li>
+        <li><a href="#" className="hover:text-yellow-400">Documentation</a></li>
+        <li><a href="#" className="hover:text-yellow-400">Research Papers</a></li>
+        <li><a href="#" className="hover:text-yellow-400">FAQs</a></li>
+      </ul>
+    </div>
+
+    {/* Follow Us */}
+    <div>
+      <h3 className="font-bold text-lg mb-2 text-yellow-400">Follow Us</h3>
+      <ul className="text-sm space-y-1">
+        <li><a href="#" className="hover:text-yellow-400">Facebook</a></li>
+        <li><a href="#" className="hover:text-yellow-400">Twitter</a></li>
+        <li><a href="#" className="hover:text-yellow-400">Instagram</a></li>
+        <li><a href="#" className="hover:text-yellow-400">LinkedIn</a></li>
+        <li><a href="#" className="hover:text-yellow-400">YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div className="mt-4 border-t border-gray-600 pt-2 text-center text-sm">
+    &copy; 2025 Neural Nexus. All Rights Reserved.
+  </div>
+</footer>
+
     </div>
   );
 }

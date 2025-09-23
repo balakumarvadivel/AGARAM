@@ -65,31 +65,29 @@ export default function About() {
       </section>
 
       {/* Team Section */}
-     {/* Team Section */}
-<section className="py-16 px-6 text-center">
-  <h2 className="text-3xl md:text-4xl font-bold mb-12 animate-fadeIn text-heritageGold">
-    Meet the Team
-  </h2>
-  <div className="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-6xl mx-auto">
-    {[
-      {name: "Balakumar V", role: "Frontend Developer – Builds interactive UI components and ensures responsive design."},
-      {name: "Sakthiroopa A T", role: "OCR Specialist – Extracts text from ancient manuscripts using Tesseract and OpenCV."},
-      {name: "Thamarai Manalan R", role: "AI Translator – Converts classical scripts into modern language while preserving meaning."},
-      {name: "Shobika P", role: "Script Generator – Condenses manuscripts into scene-based narratives for storytelling."},
-      {name: "Vasantharaj M", role: "Video Generator – Creates visual storytelling content from scripts."},
-      {name: "Selvasobika M", role: "OCR Converter – Processes scanned documents into editable digital formats."}
-    ].map((item, index) => (
-      <div
-        key={index}
-        className="p-6 rounded-lg shadow-lg hover:scale-105 transition-transform duration-500 bg-black/50 text-white animate-fadeIn"
-      >
-        <h3 className="font-bold text-xl mb-2 text-heritageGold">{item.name}</h3>
-        <p className="text-sm leading-relaxed">{item.role}</p>
-      </div>
-    ))}
-  </div>
-</section>
-
+      <section className="py-16 px-6 text-center">
+        <h2 className="text-3xl md:text-4xl font-bold mb-12 animate-fadeIn text-heritageGold">
+          Meet the Team
+        </h2>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-6xl mx-auto">
+          {[
+            {name: "Balakumar V", role: "Frontend Developer – Builds interactive UI components and ensures responsive design."},
+            {name: "Sakthiroopa A T", role: "OCR Specialist – Extracts text from ancient manuscripts using Tesseract and OpenCV."},
+            {name: "Thamarai Manalan R", role: "AI Translator – Converts classical scripts into modern language while preserving meaning."},
+            {name: "Shobika P", role: "Script Generator – Condenses manuscripts into scene-based narratives for storytelling."},
+            {name: "Vasantharaj M", role: "Video Generator – Creates visual storytelling content from scripts."},
+            {name: "Selvasobika M", role: "OCR Converter – Processes scanned documents into editable digital formats."}
+          ].map((item, index) => (
+            <div
+              key={index}
+              className="p-6 rounded-lg shadow-lg hover:scale-105 transition-transform duration-500 bg-black/50 text-white animate-fadeIn"
+            >
+              <h3 className="font-bold text-xl mb-2 text-heritageGold">{item.name}</h3>
+              <p className="text-sm leading-relaxed">{item.role}</p>
+            </div>
+          ))}
+        </div>
+      </section>
 
       {/* Vision & Philosophy Section */}
       <section className="py-16 px-6 text-center">
@@ -112,31 +110,56 @@ export default function About() {
       </section>
 
       {/* Footer */}
-      <footer className="py-12 mt-12 text-center bg-black/30 text-white">
-        <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <footer className="py-6 mt-8 bg-black/30 text-white">
+        <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-6">
+          
+          {/* About Section */}
           <div>
-            <h3 className="font-bold text-xl mb-4 text-heritageGold">Neural Nexus</h3>
-            <p className="text-sm leading-relaxed">
-              Preserving heritage manuscripts through AI-powered storytelling and immersive culture exploration.
+            <h3 className="font-bold text-lg mb-2 text-yellow-400">Neural Nexus</h3>
+            <p className="text-sm leading-relaxed mb-2">
+              Preserving heritage manuscripts through AI-powered storytelling and making cultural knowledge accessible to the world.
             </p>
+            <p className="text-xs text-gray-300">✨ Bridging the past with the future ✨</p>
           </div>
+
+          {/* Quick Links */}
           <div>
-            <h3 className="font-bold text-xl mb-4 text-heritageGold">Quick Links</h3>
-            <ul className="text-sm space-y-2">
-              <li><a href="/" className="hover:text-heritageGold">Home</a></li>
-              <li><a href="/contact" className="hover:text-heritageGold">Contact</a></li>
+            <h3 className="font-bold text-lg mb-2 text-yellow-400">Quick Links</h3>
+            <ul className="text-sm space-y-1">
+              <li><a href="/" className="hover:text-yellow-400">Home</a></li>
+              <li><a href="/upload" className="hover:text-yellow-400">Showcase</a></li>
+              <li><a href="/about" className="hover:text-yellow-400">About</a></li>
+              <li><a href="/contact" className="hover:text-yellow-400">Contact</a></li>
             </ul>
           </div>
+
+          {/* Resources */}
           <div>
-            <h3 className="font-bold text-xl mb-4 text-heritageGold">Follow Us</h3>
-            <div className="flex justify-center space-x-4">
-              <a href="#" className="hover:text-heritageGold">FaceBook</a>
-              <a href="#" className="hover:text-heritageGold">Twitter</a>
-              <a href="#" className="hover:text-heritageGold">InstaGram</a>
-            </div>
+            <h3 className="font-bold text-lg mb-2 text-yellow-400">Resources</h3>
+            <ul className="text-sm space-y-1">
+              <li><a href="#" className="hover:text-yellow-400">Blog</a></li>
+              <li><a href="#" className="hover:text-yellow-400">Documentation</a></li>
+              <li><a href="#" className="hover:text-yellow-400">Research Papers</a></li>
+              <li><a href="#" className="hover:text-yellow-400">FAQs</a></li>
+            </ul>
+          </div>
+
+          {/* Follow Us */}
+          <div>
+            <h3 className="font-bold text-lg mb-2 text-yellow-400">Follow Us</h3>
+            <ul className="text-sm space-y-1">
+              <li><a href="#" className="hover:text-yellow-400">Facebook</a></li>
+              <li><a href="#" className="hover:text-yellow-400">Twitter</a></li>
+              <li><a href="#" className="hover:text-yellow-400">Instagram</a></li>
+              <li><a href="#" className="hover:text-yellow-400">LinkedIn</a></li>
+              <li><a href="#" className="hover:text-yellow-400">YouTube</a></li>
+            </ul>
           </div>
         </div>
-        <p className="text-center text-sm mt-8">&copy; 2025 Neural Nexus. All Rights Reserved.</p>
+
+        <div className="mt-4 border-t border-gray-600 pt-2 text-center text-sm">
+          &copy; 2025 Neural Nexus. All Rights Reserved.
+        </div>
       </footer>
     </div>
   );
