@@ -253,5 +253,5 @@ export default function Upload() {
         <p className="text-center text-sm mt-4">&copy; 2025 Neural Nexus. All Rights Reserved.</p>
       </footer>
     </div>
-  );
+  ); 
 }
