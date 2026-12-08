@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="blueprintBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a2540"/>
+      <stop offset="50%" stop-color="#004080"/>
+      <stop offset="100%" stop-color="#001a33"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#blueprintBg)"/>
+
+  <!-- Grid Blueprint Lines -->
+  <g stroke="#ffffff" stroke-width="0.5" opacity="0.15">
+    <line x1="0" y1="50" x2="800" y2="50"/><line x1="0" y1="100" x2="800" y2="100"/>
+    <line x1="0" y1="150" x2="800" y2="150"/><line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="250" x2="800" y2="250"/><line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="100" y1="0" x2="100" y2="450"/><line x1="200" y1="0" x2="200" y2="450"/>
+    <line x1="300" y1="0" x2="300" y2="450"/><line x1="400" y1="0" x2="400" y2="450"/>
+    <line x1="500" y1="0" x2="500" y2="450"/><line x1="600" y1="0" x2="600" y2="450"/>
+    <line x1="700" y1="0" x2="700" y2="450"/>
+  </g>
+
+  <!-- Gear Cogs Blueprint -->
+  <g transform="translate(400, 160)" stroke="#FFBF00" stroke-width="3" fill="none">
+    <circle r="60"/>
+    <circle r="35"/>
+    <circle r="15" fill="#FFBF00"/>
+    <!-- Gear teeth -->
+    <rect x="-10" y="-75" width="20" height="15" fill="#FFBF00"/>
+    <rect x="-10" y="60" width="20" height="15" fill="#FFBF00"/>
+    <rect x="-75" y="-10" width="15" height="20" fill="#FFBF00"/>
+    <rect x="60" y="-10" width="15" height="20" fill="#FFBF00"/>
+    <rect x="-55" y="-55" width="15" height="15" transform="rotate(45)" fill="#FFBF00"/>
+    <rect x="40" y="-55" width="15" height="15" transform="rotate(45)" fill="#FFBF00"/>
+    <rect x="-55" y="40" width="15" height="15" transform="rotate(45)" fill="#FFBF00"/>
+    <rect x="40" y="40" width="15" height="15" transform="rotate(45)" fill="#FFBF00"/>
+  </g>
+
+  <!-- Technical Compass -->
+  <g transform="translate(260, 160) scale(0.7)" stroke="#64B5F6" stroke-width="4" fill="none">
+    <circle cx="0" cy="0" r="10" fill="#64B5F6"/>
+    <line x1="0" y1="0" x2="-40" y2="90"/>
+    <line x1="0" y1="0" x2="40" y2="90"/>
+    <line x1="-30" y1="60" x2="30" y2="60"/>
+  </g>
+
+  <!-- Header Text -->
+  <text x="400" y="345" font-family="'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="36" fill="#FFBF00" text-anchor="middle" letter-spacing="3">ENGINEER'S DAY</text>
+  <text x="400" y="385" font-family="'Segoe UI', Roboto, sans-serif" font-weight="600" font-size="18" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">SIR M. VISVESVARAYA JAYANTI • 15TH SEPTEMBER</text>
+</svg>

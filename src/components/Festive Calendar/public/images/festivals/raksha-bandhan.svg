@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="rakhiBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#800020"/>
+      <stop offset="50%" stop-color="#b00020"/>
+      <stop offset="100%" stop-color="#4a000e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#rakhiBg)"/>
+
+  <!-- Golden Rays -->
+  <circle cx="400" cy="170" r="140" fill="#FFBF00" opacity="0.12"/>
+  
+  <!-- Rakhi Thread Horizontal -->
+  <line x1="50" y1="170" x2="750" y2="170" stroke="#FFD700" stroke-width="6" stroke-dasharray="12 4"/>
+  <line x1="50" y1="170" x2="750" y2="170" stroke="#FF0055" stroke-width="3"/>
+
+  <!-- Ornate Rakhi Centerpiece -->
+  <g transform="translate(400, 170)">
+    <!-- Outer Flower Petals -->
+    <circle r="75" fill="#FFBF00"/>
+    <circle r="60" fill="#D32F2F"/>
+    <circle r="45" fill="#FFBF00"/>
+    <circle r="30" fill="#FFFFFF"/>
+    <circle r="15" fill="#D32F2F"/>
+    
+    <!-- Decorative Beads -->
+    <circle cx="-90" cy="0" r="12" fill="#FFBF00"/>
+    <circle cx="-115" cy="0" r="8" fill="#FFFFFF"/>
+    <circle cx="90" cy="0" r="12" fill="#FFBF00"/>
+    <circle cx="115" cy="0" r="8" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Text Header -->
+  <text x="400" y="345" font-family="'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="36" fill="#FFBF00" text-anchor="middle" letter-spacing="3">RAKSHA BANDHAN</text>
+  <text x="400" y="385" font-family="'Segoe UI', Roboto, sans-serif" font-weight="600" font-size="18" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">CELEBRATING SIBLING LOVE • 28TH AUGUST</text>
+</svg>

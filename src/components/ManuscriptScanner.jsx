@@ -35,7 +35,7 @@ export default function ManuscriptScanner() {
 
   return (
     <div className="min-h-screen bg-heritagePattern bg-cover bg-fixed text-white flex flex-col items-center py-10 px-4">
-      <h1 className="text-3xl md:text-4xl font-bold text-heritageGold mb-6">
+      <h1 className="text-3xl md:text-4xl font-bold text-[#371D10] mb-6">
         Manuscript Scanner
       </h1>
 
@@ -76,7 +76,7 @@ export default function ManuscriptScanner() {
       {/* Captured Image */}
       {scannedImage && (
         <div className="mt-8">
-          <h2 className="text-xl font-semibold text-heritageGold mb-2">
+          <h2 className="text-xl font-semibold text-[#371D10] mb-2">
             Captured Image:
           </h2>
           <img
@@ -89,11 +89,11 @@ export default function ManuscriptScanner() {
 
       {/* Extracted Text */}
       <div className="mt-10 max-w-3xl w-full">
-        <h2 className="text-xl font-semibold text-heritageGold mb-2">
+        <h2 className="text-xl font-semibold text-[#371D10] mb-2">
           Extracted Text:
         </h2>
         {loading ? (
-          <p className="text-yellow-300 animate-pulse">Processing OCR...</p>
+          <p className="text-[#371D10] animate-pulse">Processing OCR...</p>
         ) : (
           <p className="bg-black/50 p-4 rounded-lg whitespace-pre-line text-left">
             {extractedText || "No text extracted yet."}

@@ -1,0 +1,351 @@
+:root {
+  --calendar-yellow: #FFBF00;
+  --calendar-white: #ffffff;
+  --calendar-text: #111827;
+  --calendar-muted: #6b7280;
+  --calendar-border: #e5e7eb;
+  --bg-color: #ffffff;
+  --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.app-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: var(--calendar-text);
+  line-height: 1.5;
+}
+
+.app-header {
+  margin-bottom: 24px;
+}
+
+.app-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--calendar-text);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.app-year-badge {
+  background-color: var(--calendar-yellow);
+  font-size: 0.85rem;
+  padding: 4px 12px;
+  border-radius: 20px;
+  color: var(--calendar-text);
+  font-weight: 700;
+}
+
+/* Layout: Desktop (Details 1fr, Calendar 430px) */
+.app-main-grid {
+  display: grid;
+  grid-template-columns: 1fr 430px;
+  gap: 40px;
+  align-items: start;
+}
+
+/* Left Side: Festival Details */
+.festival-details-section {
+  background-color: var(--calendar-white);
+  border-radius: 22px;
+  padding: 28px;
+  box-shadow: var(--card-shadow);
+  border: 1px solid var(--calendar-border);
+  min-height: 480px;
+}
+
+.selected-date-header {
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 16px;
+  margin-bottom: 24px;
+}
+
+.selected-date-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--calendar-text);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.selected-date-title::before {
+  content: '';
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: var(--calendar-yellow);
+}
+
+.festival-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.festival-card {
+  background: #ffffff;
+  border: 1px solid #eaeaea;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.festival-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.festival-card-header {
+  padding: 18px 20px 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.festival-name {
+  font-size: 1.3rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--calendar-text);
+  letter-spacing: 0.5px;
+}
+
+.festival-badges {
+  display: flex;
+  gap: 8px;
+}
+
+.festival-region-badge,
+.festival-category-badge {
+  background-color: var(--calendar-yellow);
+  color: var(--calendar-text);
+  font-weight: 700;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.festival-category-badge {
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+/* Edge-to-edge filled rectangle container for all festival images (Zero black space) */
+.festival-image-container {
+  width: calc(100% - 40px);
+  height: 230px;
+  margin: 0 20px;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #f1f5f9;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Image fills rectangle completely edge-to-edge with zero black space */
+.festival-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.festival-image-source {
+  position: absolute;
+  bottom: 8px;
+  right: 10px;
+  font-size: 0.7rem;
+  color: #ffffff;
+  padding: 3px 8px;
+  background-color: rgba(0, 0, 0, 0.65);
+  border-radius: 4px;
+  backdrop-filter: blur(4px);
+  font-style: normal;
+  pointer-events: none;
+}
+
+.placeholder-source {
+  display: block;
+  font-size: 0.75rem;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+
+/* Uniform fixed rectangle placeholder matching image size */
+.festival-image-placeholder {
+  width: calc(100% - 40px);
+  height: 220px;
+  margin: 0 20px;
+  background: linear-gradient(135deg, #fff3cd 0%, #ffeeba 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #856404;
+  font-weight: 700;
+  font-size: 1.1rem;
+  border-radius: 12px;
+  border: 1px solid #ffe8a1;
+}
+
+.festival-description {
+  padding: 16px 20px 20px 20px;
+  color: #444444;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.no-festival-message {
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--calendar-muted);
+  font-size: 1.05rem;
+  background: #fafafa;
+  border-radius: 12px;
+  border: 1px dashed #dddddd;
+  margin-top: 10px;
+}
+
+/* Right Side: Calendar Component */
+.calendar-card-container {
+  width: 430px;
+  max-width: 100%;
+  background-color: var(--calendar-white);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+  border: 1px solid var(--calendar-border);
+}
+
+.calendar-card-header {
+  background-color: var(--calendar-yellow);
+  height: 60px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.calendar-header-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--calendar-text);
+  text-align: center;
+  flex: 1;
+}
+
+.calendar-nav-arrow {
+  background: transparent;
+  border: none;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: var(--calendar-text);
+  cursor: pointer;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease;
+  user-select: none;
+}
+
+.calendar-nav-arrow:hover {
+  background-color: rgba(0, 0, 0, 0.08);
+}
+
+.calendar-card-body {
+  padding: 20px;
+}
+
+.calendar-weekdays-row {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.weekday-header-cell {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--calendar-muted);
+  padding: 6px 0;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  row-gap: 10px;
+  justify-items: center;
+  align-items: center;
+}
+
+.calendar-day {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: transparent;
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--calendar-text);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+  position: relative;
+}
+
+.calendar-day:hover:not(.empty-day):not(.selected) {
+  background-color: #fff3cd;
+}
+
+.calendar-day.empty-day {
+  cursor: default;
+}
+
+.calendar-day.selected {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--calendar-yellow);
+  color: var(--calendar-text);
+  font-weight: 700;
+  box-shadow: 0 3px 10px rgba(255, 191, 0, 0.4);
+}
+
+.calendar-day.has-festivals:not(.selected)::after {
+  content: '';
+  position: absolute;
+  bottom: 6px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: var(--calendar-yellow);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .app-main-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .calendar-card-container {
+    width: 100%;
+  }
+}

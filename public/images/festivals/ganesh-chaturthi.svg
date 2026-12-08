@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ganeshBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF512F"/>
+      <stop offset="100%" stop-color="#DD2476"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#ganeshBg)"/>
+
+  <!-- Divine Aura Rays -->
+  <circle cx="400" cy="160" r="120" fill="#FFBF00" opacity="0.25"/>
+
+  <!-- Iconic Ganesha Trunk & Crown Silhouette -->
+  <g transform="translate(400, 160) scale(1.1)">
+    <!-- Crown Mukut -->
+    <polygon points="0,-90 -30,-40 30,-40" fill="#FFBF00"/>
+    <polygon points="0,-110 -15,-90 15,-90" fill="#FFFFFF"/>
+    <!-- Ears -->
+    <ellipse cx="-45" cy="-20" rx="35" ry="25" fill="#FFBF00"/>
+    <ellipse cx="45" cy="-20" rx="35" ry="25" fill="#FFBF00"/>
+    <!-- Face & Trunk -->
+    <ellipse cx="0" cy="-20" rx="30" ry="25" fill="#FFBF00"/>
+    <path d="M 0 -5 Q -25 25 -10 50 Q 5 65 25 50" fill="none" stroke="#FFBF00" stroke-width="16" stroke-linecap="round"/>
+    <!-- Tilak -->
+    <path d="M -10 -35 L 10 -35 M -12 -28 L 12 -28 M 0 -42 L 0 -20" stroke="#D32F2F" stroke-width="3"/>
+  </g>
+
+  <!-- Modak Sweet -->
+  <g transform="translate(560, 200) scale(0.6)">
+    <path d="M 0 -40 Q -30 20 0 40 Q 30 20 0 -40 Z" fill="#FFBF00"/>
+    <line x1="0" y1="-40" x2="-15" y2="30" stroke="#E65100" stroke-width="2"/>
+    <line x1="0" y1="-40" x2="15" y2="30" stroke="#E65100" stroke-width="2"/>
+  </g>
+
+  <!-- Header Text -->
+  <text x="400" y="345" font-family="'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="36" fill="#FFBF00" text-anchor="middle" letter-spacing="3">GANESH CHATURTHI</text>
+  <text x="400" y="385" font-family="'Segoe UI', Roboto, sans-serif" font-weight="600" font-size="18" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">CELEBRATING LORD GANESHA • 14TH SEPTEMBER</text>
+</svg>

@@ -41,11 +41,11 @@ export default function Feedback() {
       {/* Feedback Section */}
       <div className="flex-1 flex justify-center items-center px-6 py-16">
         <div className="bg-black/70 backdrop-blur-md text-parchment shadow-2xl rounded-2xl max-w-2xl w-full p-8 md:p-10">
-          <h2 className="text-3xl font-bold text-center text-[#FFD700] mb-2">
+          <h2 className="text-3xl font-bold text-center text-[#371D10] mb-2">
             Share Your Feedback
           </h2>
           <p className="text-center text-sm text-parchment/80 mb-6">
-            Help us improve <span className="text-[#FFB347]">NeuralNexus</span>{" "}
+            Help us improve <span className="text-[#371D10]">AGARAM</span>{" "}
             by sharing your experience and suggestions. We value your input and
             will respond within 24 hours.
           </p>
@@ -102,7 +102,7 @@ export default function Feedback() {
                     <span
                       className={`transition ${
                         formData.rating >= star
-                          ? "text-[#FFD700]"
+                          ? "text-[#371D10]"
                           : "text-parchment/40"
                       }`}
                     >
@@ -184,55 +184,12 @@ export default function Feedback() {
             >
               Submit Feedback
             </button>
-            <p className="text-right text-sm text-[#FFB347] mt-2">
+            <p className="text-right text-sm text-[#371D10] mt-2">
               We’ll resolve it soon!
             </p>
           </form>
         </div>
       </div>
-
-      {/* Footer Section */}
-      <footer className="py-8 mt-12 bg-black/30 text-parchment">
-        <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-6">
-
-          {/* About */}
-          <div>
-            <h3 className="font-bold text-lg mb-2 text-yellow-400">Neural Nexus</h3>
-            <p className="text-sm leading-relaxed mb-2">
-              Preserving heritage manuscripts through AI-powered storytelling
-              and immersive cultural exploration.
-            </p>
-            <p className="text-xs text-gray-300">✨ Bridging the past with the future ✨</p>
-          </div>
-
-          {/* Quick Links */}
-          <div>
-            <h3 className="font-bold text-lg mb-2 text-yellow-400">Quick Links</h3>
-            <ul className="text-sm space-y-1">
-              <li><a href="/" className="hover:text-yellow-400">Home</a></li>
-              <li><a href="/about" className="hover:text-yellow-400">About</a></li>
-              <li><a href="/upload" className="hover:text-yellow-400">Upload</a></li>
-              <li><a href="/contact" className="hover:text-yellow-400">Contact</a></li>
-            </ul>
-          </div>
-
-          {/* Follow Us */}
-          <div>
-            <h3 className="font-bold text-lg mb-2 text-yellow-400">Follow Us</h3>
-            <ul className="text-sm space-y-1">
-              <li><a href="#" className="hover:text-yellow-400">Facebook</a></li>
-              <li><a href="#" className="hover:text-yellow-400">Twitter</a></li>
-              <li><a href="#" className="hover:text-yellow-400">Instagram</a></li>
-              <li><a href="#" className="hover:text-yellow-400">LinkedIn</a></li>
-              <li><a href="#" className="hover:text-yellow-400">YouTube</a></li>
-            </ul>
-          </div>
-
-        </div>
-        <div className="mt-4 border-t border-gray-600 pt-2 text-center text-sm text-gray-200">
-          &copy; 2025 Neural Nexus. All Rights Reserved.
-        </div>
-      </footer>
     </div>
   );
 }
